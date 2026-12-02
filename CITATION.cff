@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the OrdiGrad paper when using this software. Publication metadata is provisional."
+title: "OrdiGrad: Ordinal Gradient Surgery for Multi-Objective Optimization with Ordinal Preferences"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Zhou
+    given-names: Shiji
+  - family-names: Wang
+    given-names: Ruodong
+  - family-names: Lyu
+    given-names: Kunlin
+  - family-names: Zhang
+    given-names: Lei
+  - family-names: Sun
+    given-names: Yifan
